@@ -27,8 +27,9 @@ class ExperienceDetailScreen extends StatelessWidget {
                   experience.thumbnail,
                   width: double.infinity,
                   fit: BoxFit.cover,
+                  webHtmlElementStrategy: WebHtmlElementStrategy.prefer,
                   errorBuilder: (context, error, stackTrace) =>
-                      const SizedBox.shrink(),
+                      Text('Gagal memuat gambar: $error'),
                 ),
               ),
               const SizedBox(height: 16),
