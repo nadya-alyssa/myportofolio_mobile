@@ -148,15 +148,15 @@ class _ProjectFormPageState extends State<ProjectFormPage> {
                 child: TextFormField(
                   controller: _titleController,
                   decoration: InputDecoration(
-                    hintText: "Title",
-                    labelText: "Title",
+                    hintText: "Nama Proyek",
+                    labelText: "Nama Proyek",
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(5.0),
                     ),
                   ),
                   validator: (String? value) {
                     if (value == null || value.trim().isEmpty) {
-                      return "Title tidak boleh kosong!";
+                      return "Nama proyek tidak boleh kosong!";
                     }
                     return null;
                   },
@@ -169,15 +169,15 @@ class _ProjectFormPageState extends State<ProjectFormPage> {
                   controller: _descriptionController,
                   maxLines: 5,
                   decoration: InputDecoration(
-                    hintText: "Description",
-                    labelText: "Description",
+                    hintText: "Deskripsi Proyek",
+                    labelText: "Deskripsi Proyek",
                     border: OutlineInputBorder(
                       borderRadius: BorderRadius.circular(5.0),
                     ),
                   ),
                   validator: (String? value) {
                     if (value == null || value.trim().isEmpty) {
-                      return "Description tidak boleh kosong!";
+                      return "Deskripsi proyek tidak boleh kosong!";
                     }
                     return null;
                   },
